@@ -8,7 +8,6 @@ This guide shows you how to get premium features at a fair price, so your websit
 
 Below, you will find the key features, benefits, plans, prices and buying steps. You can also check the live [cPanel hosting plans](https://www.youstable.com/cpanel-hosting).
 
-![cPanel Hosting in India](premium-cpanel-hosting-in-india.webp)
 
 ## What Makes cPanel Hosting in India Premium?
 
@@ -24,7 +23,6 @@ LiteSpeed with LSCache serves cached pages quickly. This helps visitors on mobil
 
 Imunify360 adds a firewall and malware scanning to your account. Free SSL encrypts data between your visitors and your website.
 
-![cPanel Hosting in India security features](cpanel-hosting-in-india-security.webp)
 
 Weekly backups help you restore files after a mistake. Online stores should also keep their own daily backups.
 
@@ -32,7 +30,6 @@ Weekly backups help you restore files after a mistake. Online stores should also
 
 YouStable offers a 99.95% uptime guarantee, explained in its [SLA](https://www.youstable.com/sla). Support is available 24/7 when something goes wrong.
 
-![cPanel Hosting in India key features](cpanel-hosting-in-india-features.webp)
 
 ## Benefits of cPanel Hosting in India
 
@@ -66,7 +63,6 @@ YouStable offers three plans. The prices below exclude GST.
 | YouProfessional | ₹319 | ₹11,484 | ₹399 | ₹4,788 |
 | YouElite | ₹399 | ₹14,364 | ₹499 | ₹5,988 |
 
-![cPanel Hosting in India plans and prices](cpanel-hosting-in-india-plans.webp)
 
 | Feature | YouStart | YouProfessional | YouElite |
 |---|---|---|---|
@@ -109,7 +105,6 @@ The lowest monthly figure is only part of the story. Check what you pay today an
 
 A 3-year term lowers the monthly price by ₹50 to ₹100. It also needs a larger payment upfront.
 
-![cPanel Hosting in India best price comparison](cpanel-hosting-in-india-best-value.webp)
 
 Choose 1-year billing if your project is new or your budget is tight. You can also compare [monthly web hosting](https://www.youstable.com/monthly-web-hosting), which does not include a free domain.
 
@@ -129,7 +124,6 @@ Please read the [refund policy](https://www.youstable.com/refund-policy) before 
 
 cPanel Hosting in India works for many users. Your website type decides which plan makes sense.
 
-![cPanel Hosting in India plan for every user](cpanel-hosting-in-india-who-should-buy.webp)
 
 ### Blogs and Portfolios
 
@@ -145,13 +139,10 @@ Stores and agencies need more RAM and site capacity. YouElite is the better choi
 
 If your site often hits CPU or RAM limits, move to [cPanel VPS hosting](https://www.youstable.com/vps-hosting/cpanel).
 
-![How to choose cPanel Hosting in India](choose-cpanel-hosting-in-india.webp)
-
 ## How to Buy cPanel Hosting in India
 
 You can get started in five steps:
 
-![How to buy cPanel Hosting in India](buy-cpanel-hosting-in-india.webp)
 
 1. **Choose a plan** on the [cPanel hosting page](https://www.youstable.com/cpanel-hosting).
 2. **Select the billing term**, either 1 year or 3 years.
